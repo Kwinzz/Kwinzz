@@ -30,7 +30,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Neuron](https://github.com/Kwinzz/Neuron)** | Desktop cockpit for AI coding agents with parallel chats, shared memory, inline diffs, and multi-device control. | `TypeScript` |
+| **[Neuron](https://github.com/Kwinzz/Neuron)** | Desktop cockpit for AI coding agents with parallel chats, shared memory, inline diffs, and multi-device control. | `TypeScript` `Rust` |
 | **[rosboard](https://github.com/Kwinzz/rosboard)** | ROS node turning a robot into a web server to visualize ROS topics with filters. | `JavaScript` `ROS` |
 
 ---
