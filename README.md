@@ -13,8 +13,6 @@ kwinzz@strasbourg:~$ neuron status --user kwinzz
   ● into       developer tools · AI workflows · robotics (ROS)
   ● stack      rust · typescript · tauri · react · python · c
   ● contact    kwinz.kevin@gmail.com
-
-  agents online: claude-code · codex · antigravity     coffee quota: ████████░░ 80%
 ```
 
 ## Neuron
@@ -23,12 +21,7 @@ kwinzz@strasbourg:~$ neuron status --user kwinzz
 <img src="https://img.shields.io/badge/Windows%20%7C%20Linux-30363d?style=flat-square" alt="Windows | Linux" />
 <img src="https://img.shields.io/badge/Tauri%20%2B%20React-30363d?style=flat-square&logo=tauri&logoColor=24C8D8" alt="Tauri + React" />
 
-Neuron drives your command-line AI agents (**Claude Code**, **Codex**, **Antigravity** and custom CLIs) from a single desktop app. It has no AI of its own: it runs the CLIs you already have, on your own subscriptions.
-
-- **Parallel chats & sub-agents**: live tracking, inline diffs, approval requests
-- **Shared memory**: one memory for every agent, through a built-in MCP server
-- **Quotas & costs**: subscription windows, tokens and costs per agent and project
-- **Multi-device**: pair PCs or headless Linux servers, drive agents remotely
+A desktop app that drives your command-line AI agents (Claude Code, Codex, Antigravity and custom CLIs) from one place, using your own subscriptions.
 
 **[→ Download the latest release](https://github.com/Kwinzz/Neuron/releases/latest)**
 
