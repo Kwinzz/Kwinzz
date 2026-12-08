@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/Kwinzz/Neuron"><img src="https://img.shields.io/badge/Featured-Neuron-181717?style=for-the-badge&logo=github&logoColor=white" alt="Neuron" /></a></a> <a href="mailto:kwinz.kevin@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/Kwinzz/Neuron"><img src="https://img.shields.io/badge/Featured-Neuron-181717?style=for-the-badge&logo=github&logoColor=white" alt="Neuron" /></a> <a href="mailto:kwinz.kevin@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
 </div>
